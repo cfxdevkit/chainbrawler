@@ -48,7 +48,7 @@
     "@types/chai": "^5.2.2",
     "@types/node": "^20.19.43",
     "tsx": "^4.23.15",
-    "turbo": "^2.11.13"
+    "turbo": "^2.11.14"
   },
   "dependencies": {
     "postcss": "^8.5.34"
