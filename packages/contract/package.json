@@ -37,7 +37,7 @@
     "prettier-plugin-solidity": "^2.5.0",
     "solhint": "^6.2.5",
     "solidity-coverage": "^0.8.17",
-    "viem": "^2.58.14"
+    "viem": "^2.58.15"
   },
   "dependencies": {
     "@openzeppelin/contracts": "^4.9.6"
